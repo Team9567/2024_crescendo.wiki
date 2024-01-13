@@ -11,7 +11,7 @@ Items marked with a ~~strikethrough~~ are tools not used in this year's robot.
 | Software | Direct Download Link | Use |
 | -------- | -------------------- | --- |
 | [WPILib 2024](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) | [WPILib Windows 64-bit 2024.1.1](https://packages.wpilib.workers.dev/installer/v2024.1.1/Win64/WPILib_Windows-2024.1.1.iso) | Coding station |
-| [Git for Windows](https://git-scm.com/download/win) | [Git Windows 64-bit 2.43.0](https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/PortableGit-2.43.0-64-bit.7z.exe) | Coding station |
+| [Git for Windows](https://git-scm.com/download/win) | [Git Windows 64-bit 2.43.0](https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/Git-2.43.0-64-bit.exe) | Coding station |
 | [FRC Radio Configuration Utility](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html) | [FRC Radio Configuration Utility 64-bit 24.0.1](https://firstfrc.blob.core.windows.net/frc2024/Radio/FRC_Radio_Configuration_24_0_1.zip) | Robot bringup station |
 | ~~[Phoenix Tuner](https://store.ctr-electronics.com/software/)~~ | ~~[Phoenix Tuner X in Microsoft App Store](https://apps.microsoft.com/detail/9NVV4PWDW27Z)~~ | ~~Robot bringup station~~ |
 | ~~[Phoenix FRC Installer](https://docs.ctr-electronics.com/)~~ | ~~[Phoenix FRC Installer 64-bit 2024](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases/download/v24.1.0/Phoenix-Offline_v24.1.0.exe)~~ | ~~Robot bringup station~~ |
