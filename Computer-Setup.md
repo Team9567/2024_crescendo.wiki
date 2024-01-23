@@ -14,6 +14,7 @@ Items marked with a ~~strikethrough~~ are tools not used in this year's robot.
 | [Git for Windows](https://git-scm.com/download/win) | [Git Windows 64-bit 2.43.0](https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/Git-2.43.0-64-bit.exe) | Coding station |
 | [FRC Radio Configuration Utility](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html) | [FRC Radio Configuration Utility 64-bit 24.0.1](https://firstfrc.blob.core.windows.net/frc2024/Radio/FRC_Radio_Configuration_24_0_1.zip) | Robot bringup station |
 | [Java Runtime Environment 8](https://java.com/en/download) | | Robot Bringup Station |  | 
+| Balena Etcher | | Robot Bringup Station (esp RoboRIO v2) |
 | ~~[Phoenix Tuner](https://store.ctr-electronics.com/software/)~~ | ~~[Phoenix Tuner X in Microsoft App Store](https://apps.microsoft.com/detail/9NVV4PWDW27Z)~~ | ~~Robot bringup station~~ |
 | ~~[Phoenix FRC Installer](https://docs.ctr-electronics.com/)~~ | ~~[Phoenix FRC Installer 64-bit 2024](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases/download/v24.1.0/Phoenix-Offline_v24.1.0.exe)~~ | ~~Robot bringup station~~ |
 | [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/gs/install) | [REV Hardware Client 64-bit 1.6.2](https://github.com/REVrobotics/REV-Software-Binaries/releases/download/rhc-1.6.2/REV-Hardware-Client-Setup-1.6.2.exe) | Robot bringup station |
