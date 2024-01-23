@@ -22,7 +22,7 @@ Items marked with a ~~strikethrough~~ are tools not used in this year's robot.
 
 See the [WPILib documentation on Installing the Software](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/index.html) for additional support.
 
-See the [Robot Bringup](Robot Bringup) wiki page for more information on using these tools to configure your robot.
+See the [Robot Bringup](Robot-Bringup) wiki page for more information on using these tools to configure your robot.
 
 # Third Party Libraries
 
