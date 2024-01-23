@@ -22,6 +22,8 @@ Items marked with a ~~strikethrough~~ are tools not used in this year's robot.
 
 See the [WPILib documentation on Installing the Software](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/index.html) for additional support.
 
+Installing notes: To flash a Roborio 2 point O you need to follow different steps. Remove the SD card from the Roborio and flash it using balena etcher then use the Roborio imaging tool to update the team number.
+
 # Third Party Libraries
 
 These are added to your robot project in vscode via the WPILib command `Manage Vendor Libraries`.  Choose `Install new library (online)`, and copy/paste the URL for the required library, then build your project to make it download the necessary libraries.
