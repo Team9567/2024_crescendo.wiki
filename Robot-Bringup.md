@@ -64,3 +64,9 @@ I believe firmware updates and radio configuration can be performed from the sec
 
 If a new release of the firmware is available, be sure to use the firmware installation button before configuring.
 
+# Troubleshooting
+
+* If the RevRobotics tool is having difficulty configuring devices over the CAN bus, turn off the robot, and plug the USB C cable into each CAN device one at a time
+* When configuring/updating the radio, when in doubt, power it via the barrel connector (there's a low voltage power port on the PDH you can run the power from) and plug your laptop into the ethernet port next to the barrel connector
+* When configuring the radio or connecting to the roborio, disable any extraneous network connections on your laptop
+* If the laptop has gone to sleep previously in this boot session, and you're running into problems, try rebooting the laptop
