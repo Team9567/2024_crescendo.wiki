@@ -1,3 +1,5 @@
+See the [Computer Setup](https://github.com/Team9567/2024_crescendo/wiki/Computer-Setup) page for where to get the software used to perform these steps.
+
 # Load Firmware onto Power Distribution Hub (PDH)
 
 ## First Time Setup (brand new PDH)
