@@ -1,0 +1,5 @@
+* [KitBot Resources](https://www.firstinspires.org/resource-library/frc/kitbot)
+* [WpiLib Examples](https://docs.wpilib.org/en/stable/docs/software/examples-tutorials/wpilib-examples.html)
+* [navX Examples](https://pdocs.kauailabs.com/navx-mxp/examples/)
+* [LimeLight Getting Started](https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary)
+* [RevRobotics Examples](https://opensource.revrobotics.com/#frcwpilib-example-code)
