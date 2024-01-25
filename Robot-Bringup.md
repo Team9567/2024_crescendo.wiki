@@ -83,6 +83,60 @@ I believe firmware updates and radio configuration can be performed from the sec
 
 If a new release of the firmware is available, be sure to use the firmware installation button before configuring.
 
+# Limelight Setup
+
+## Firmware update (2/2+)
+
+* Power off your Limelight
+* Download the latest USB drivers, Limelight OS image, and Balena Flash tool from from the [Downloads Page](https://limelightvision.io/pages/downloads)
+* Run a USB->MicroUSB cable from your laptop to your limelight. Your limelight will power on automatically
+* Run `Balena Etcher` as an administrator
+  * It may take up to 20 seconds for your machine to recognize the camera
+* Select the latest .zip image in your downloads folder
+* Select a `Compute Module` device in the `Drives` menu
+* Click `Flash`
+* Once flashing is complete, remove the usb cable from your limelight
+
+## Comms/Networking Setup
+
+The static IP instructions are recommended during events for reliability. Follow these steps before starting:
+
+* Go to add/remove programs in windows, and search for `bonjour`
+  * How many items do you see?
+    * If there are two (2) items with `bonjour` in their names, uninstall `bonjour print services`
+    * If there are no (0) items with `bonjour` in their names, install bonjour from our Downloads page
+* Reboot your Limelight/Robot and computer
+* Download the Limelight Finder Tool from the [Downloads](https://limelightvision.io/pages/downloads) page
+
+## Set Team Number
+
+* Power-up your robot, and connect your laptop to your robot’s network
+* After your Limelight flashes its LED array, open the Limelight Finder Tool and search for your Limelight or navigate to http://limelight.local:5801/. This is the configuration panel
+* Navigate to the `Settings` tab on the left side of the interface
+* Enter your team number and press the `Update Team Number` button
+
+## Set Static IP
+
+* Change your `IP Assignment` to `Static`
+* Set your Limelight’s IP address to `10.TE.AM.11`
+  * NOTE: Teams with zeros need to pay special attention:
+  * Team 916 uses 10.9.16.xx,
+  * Team 9106 uses 10.91.6.xx
+  * Team 9016 uses 10.90.16.xx
+* Set the Netmask to `255.255.255.0`
+* Set the Gateway to `10.TE.AM.1`
+* Click the `Update` button
+* Give your roboRIO the following static IP address: `10.TE.AM.2`
+* Power-cycle your robot
+* You will now be access your config panel at `http://10.TE.AM.11:5801/`, and your camera stream at `http://10.TE.AM.11:5800/`
+
+## Set Dynamic IP
+
+* Change your `IP Assignment` to `Automatic`
+* Click the `Update` button
+* Power-cycle your robot
+* You can continue be access your config panel at http://limelight.local:5801/, and your camera stream at http://limelight.local:5800/
+
 # Troubleshooting
 
 * If the RevRobotics tool is having difficulty configuring devices over the CAN bus, turn off the robot, and plug the USB C cable into each CAN device one at a time
