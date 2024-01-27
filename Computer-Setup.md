@@ -57,9 +57,13 @@ Save the script contents as a `.ps1` file, e.g. `DisableWindowsNCISProbe.ps1`, a
   # set-executionpolicy remotesigned
   Set-ItemProperty -Path "Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\NlaSvc\Parameters\Internet" -Name "EnableActiveProbing" -Value 0
   ```
-2. Create a shortcut for connecting to your robot's wifi network
+2. Create a script for connecting to your robot's wifi network
   ```
   # Run `netsh show wlan profile` to get the name that should be used here
   # it might match the network ssid, but it's not guaranteed
   netsh wlan connect name=<NAME> ssid=<SSID>
+  ```
+3. Create a windows shortcut to the wifi network script on your desktop, change the Target of the shortcut to
+  ```
+  C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File "C:\Users\team9\Documents\ConnectTo9567Network.ps1"
   ```
