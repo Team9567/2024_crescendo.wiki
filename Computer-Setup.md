@@ -44,3 +44,21 @@ The current set of vendor library URLs can be found on the [WPILib Third Party L
 * [PathPlanner Library](https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib.json)
 * [ChoreoLib](https://sleipnirgroup.github.io/ChoreoLib/dep/ChoreoLib.json)
 
+# Experimental Options
+
+Save the script contents as a `.ps1` file, e.g. `DisableWindowsNCISProbe.ps1`, and then put it where you can easily double-click on it.
+
+1. Disable Windows NCIS Probing to speed up connecting to wifi networks that don't have internet connections (like the robot)
+  ```
+  # Disables Windows NCSI network connectivity check to speed up connecting to
+  # Wifi networks that don't provide internet access
+  # Needs a powershell security exception by running this command in an admin shell
+  # set-executionpolicy remotesigned
+  Set-ItemProperty -Path "Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\NlaSvc\Parameters\Internet" -Name "EnableActiveProbing" -Value 0
+  ```
+2. Create a shortcut for connecting to your robot's wifi network
+  ```
+  # Run `netsh show wlan profile` to get the name that should be used here
+  # it might match the network ssid, but it's not guaranteed
+  netsh wlan connect name=<NAME> ssid=<SSID>
+  ```
