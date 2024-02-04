@@ -21,6 +21,7 @@ Items marked with a ~~strikethrough~~ are tools not used in this year's robot.
 | [Limelight Finder](https://limelightvision.io/pages/downloads) | [Limelight Finder Tool 64-bit 1.0.1](https://downloads.limelightvision.io/software/LimelightFinderSetup1_0_1.exe) | Robot bringup station |
 | Bonjour | [Apple Bonjour Print Services Installer](https://support.apple.com/downloads/DL999/en_US/BonjourPSSetup.exe) | Robot bringup station (required by limelight, uninstall Bonjour Print Services and reboot) |
 | [FRC Game Tools](https://www.ni.com/en/support/downloads/drivers/download.frc-game-tools.html#500107) | [FRC Game Tools 64-bit 2024](https://packages.wpilib.workers.dev/game-tools/ni-frc-2024-game-tools_24.0.0_offline.iso) | Driver station |
+| [GrappleHook Configuration Tool](https://github.com/GrappleRobotics/GrappleHook) | [GrappleHook 64-bit v24.1.0](https://github.com/GrappleRobotics/GrappleHook/releases/download/v24.1.0/GrappleHook_24.1.0_x64-setup.exe) | Robot bringup station |
 
 See the [WPILib documentation on Installing the Software](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/index.html) for additional support.
 
