@@ -44,6 +44,7 @@ The current set of vendor library URLs can be found on the [WPILib Third Party L
 * [PhotonVision Library](https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json)
 * [PathPlanner Library](https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib.json)
 * [ChoreoLib](https://sleipnirgroup.github.io/ChoreoLib/dep/ChoreoLib.json)
+* [Grapple](https://storage.googleapis.com/grapple-frc-maven/libgrapplefrc2024.json)
 
 # Experimental Options
 
