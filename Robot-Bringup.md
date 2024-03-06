@@ -137,6 +137,17 @@ The static IP instructions are recommended during events for reliability. Follow
 * Power-cycle your robot
 * You can continue be access your config panel at http://limelight.local:5801/, and your camera stream at http://limelight.local:5800/
 
+# NavX Setup
+
+Reseting the navx:
+
+* Make sure navx/roborio is aligned
+* Ensure robot is on flat ground
+* [Navx Calibration Docs](https://pdocs.kauailabs.com/navx-mxp/guidance/gyroaccelcalibration/#:~:text=Factory%20Calibration,-Before%20navX%2Dsensors&text=When%20you%20release%20the%20%E2%80%9CCAL,that%20occurs%20at%20our%20factory)  
+  Hold CAL for at least 10 seconds  
+  After release, check CAL light lights on briefly (ORANGE)
+* Tap reset button
+
 # Troubleshooting
 
 * If the RevRobotics tool is having difficulty configuring devices over the CAN bus, turn off the robot, and plug the USB C cable into each CAN device one at a time
